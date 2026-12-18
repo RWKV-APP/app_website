@@ -6,9 +6,9 @@ import { DistributionType } from '../types/distribution';
 import { Config } from '../config';
 import { ReleaseNotesService } from './release-notes.service';
 
-const LATEST_PUBLISHED_APP_VERSION = '4.9.3';
+const LATEST_PUBLISHED_APP_VERSION = '4.9.4';
 // App Store Lookup reports a version name, while installed clients compare build numbers.
-const IOS_UPDATE_BUILDS = new Map([['4.9.2', 767], ['4.9.3', 768]]);
+const IOS_UPDATE_BUILDS = new Map([['4.9.2', 767], ['4.9.3', 768], ['4.9.4', 769]]);
 // Other channels retain their staged release policy.
 const CURRENT_RELEASE_TYPES = new Set<string>([
   DistributionType.linuxHF,

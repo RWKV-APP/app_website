@@ -208,7 +208,7 @@ async function main() {
     appStoreRecords[0] = { ...distributions.iOSAS, ...row }
   }
   try {
-    for (const [version, build] of [['4.9.1', null], ['4.9.2', 767], ['4.9.3', 768]]) {
+    for (const [version, build] of [['4.9.1', null], ['4.9.2', 767], ['4.9.3', 768], ['4.9.4', 769]]) {
       axios.get = async (url) => {
         assert.equal(url, 'https://itunes.apple.com/lookup?id=6740192639&country=us')
         return { data: { results: [{ version }] } }
